@@ -1,0 +1,62 @@
+        /* Estilos base para el cuerpo */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #dd1313;
+        }
+
+        /* Contenedor del menú */
+        nav {
+            background-color: hsl(24, 89%, 51%); /* El color que pediste */
+            padding: 0 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Lista de navegación */
+        .menu-list {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+            justify-content: center;
+        }
+
+        /* Elementos del menú */
+        .menu-list li {
+            position: relative;
+        }
+
+        /* Enlaces */
+        .menu-list a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 20px 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        /* EFECTO HOVER */
+        .menu-list a:hover {
+            background-color: rgba(255, 255, 255, 0.1); /* Brillo sutil */
+            color: #fff;
+        }
+
+        /* Línea inferior animada al pasar el mouse */
+        .menu-list a::after {
+            content: '';
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: white;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+
+        .menu-list a:hover::after {
+            width: 60%;
+        }
